@@ -18,6 +18,15 @@
         width: 320px;
         border: 1px solid rgba(255, 215, 0, 0.5);
         backdrop-filter: blur(10px);
+
+        
+    }
+
+    .logo {
+    width: 50px; /* Ajuste conforme necessário */
+    height: auto;
+    display: block;
+    margin: 0 auto 15px auto;
     }
 
     h2 {
